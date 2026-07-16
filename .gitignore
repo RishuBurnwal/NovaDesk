@@ -1,0 +1,106 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+*.whl
+MANIFEST
+
+# ── Build Output ────────────────────────────────────────────────────────────
+build/
+dist/
+*.exe
+*.msi
+*.dmg
+*.deb
+*.rpm
+*.bak
+
+# ── PyInstaller (novadesk.spec IS tracked) ──────────────────────────────────
+*.spec.bak
+
+# ── Generated Assets ────────────────────────────────────────────────────────
+assets/icon.ico
+
+# ── Virtual Environments ────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Environment & Secrets ───────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+github_token.json
+*.pem
+*.crt
+secrets/
+
+# ── IDE & Editor ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# ── OS Files ────────────────────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+.DS_Store
+.directory
+$RECYCLE.BIN/
+*.lnk
+
+# ── Testing & Coverage ──────────────────────────────────────────────────────
+.pytest_cache/
+.hypothesis/
+test-results/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+.tox/
+
+# ── Logs & Temp Files ───────────────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+
+# ── Jupyter ─────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Graphify Output ─────────────────────────────────────────────────────────
+graphify-out/
+.graphify_python
+.graphify_cache/
+
+# ── Codex / AI Agent Work Data ──────────────────────────────────────────────
+.codex/
+
+# ── Documentation Build ─────────────────────────────────────────────────────
+site/
+_build/
+doctrees/
+
+# ── Version File (auto-generated during builds) ─────────────────────────────
+VERSION
+
+# ── Type Checking ───────────────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ── Dependency Mirrors & Caches ─────────────────────────────────────────────
+.python-libraries
+node_modules/
+pip-log.txt
+pip-delete-folder-directory.txt
